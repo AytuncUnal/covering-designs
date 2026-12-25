@@ -1,0 +1,100 @@
+# Covering designs: three new upper bounds
+
+56 covering designs, each in its own text file, with two independent checkers. Three of them use fewer blocks than the best values listed on the live Covering Repository on 25 December 2026.
+
+A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
+
+## New upper bounds
+
+| Design | Previous best on the live table | New bound | Proven minimum | Zenodo DOI |
+|---|---|---|---|---|
+| [C(41,6,2)](C_41_6_2_58.txt) | 59, Anastasios Tampakis, 2008 | **58** | 56 | [10.5281/zenodo.25629999](https://doi.org/10.5281/zenodo.25629999) |
+| [C(48,8,2)](C_48_8_2_45.txt) | 46, Franco Atzeni, 2025 | **45** | 44 | [10.5281/zenodo.25632780](https://doi.org/10.5281/zenodo.25632780) |
+| [C(86,6,2)](C_86_6_2_255.txt) | 256, Evandro De Simone and Franco Atzeni, 2026 | **255** | 244 | [10.5281/zenodo.25634595](https://doi.org/10.5281/zenodo.25634595) |
+
+So 56 ≤ C(41,6,2) ≤ 58, 44 ≤ C(48,8,2) ≤ 45 and 244 ≤ C(86,6,2) ≤ 255. These are improved upper bounds, not proofs that the new values are the smallest possible. The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
+
+## Known values
+
+**None of these improves on the best known value.** 44 of them have the same number of blocks as the best value known to us on 25 December 2026. The other 9 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
+
+| Design | Blocks here | Best known to us | Proven minimum | Best value credited to |
+|---|---|---|---|---|
+| [C(41,7,2)](C_41_7_2_42.txt) | 42 | 42 | 41 | Adam Faust |
+| [C(41,9,2)](C_41_9_2_27.txt) | 27 | 27 | 26 | Quantavane |
+| [C(53,10,2)](C_53_10_2_36.txt) | 36 | 36 | 35 | Sarg |
+| [C(54,8,2)](C_54_8_2_55.txt) | 55 | 55 | 54 |  |
+| [C(56,13,2)](C_56_13_2_24.txt) | 24 | 24 | 22 |  |
+| [C(58,10,2)](C_58_10_2_42.txt) | 42 | 42 | 41 | Adam Faust |
+| [C(61,11,2)](C_61_11_2_39.txt) | 39 | 39 | 37 |  |
+| [C(62,17,2)](C_62_17_2_18.txt) | 18 | 18 | 17 |  |
+| [C(65,14,2)](C_65_14_2_28.txt) | 28 | 28 | 27 | Quantavane |
+| [C(66,12,2)](C_66_12_2_38.txt) | 38 | 38 | 37 | Quantavane |
+| [C(70,21,2)](C_70_21_2_15.txt) | 15 | 15 | 14 | Quantavane |
+| [C(71,16,2)](C_71_16_2_26.txt) | 26 | 26 | 24 |  |
+| [C(75,17,2)](C_75_17_2_26.txt) | 26 | 26 | 23 | Quantavane |
+| [C(76,14,2)](C_76_14_2_38.txt) | 38 | 38 | 36 |  |
+| [C(77,12,2)](C_77_12_2_52.txt) | 52 | 52 | 49 | Sarg |
+| [C(77,13,2)](C_77_13_2_43.txt) | 43 | 43 | 42 |  |
+| [C(82,18,2)](C_82_18_2_27.txt) | 27 | 27 | 26 | Quantavane |
+| [C(82,19,2)](C_82_19_2_24.txt) | 24 | 24 | 22 |  |
+| [C(86,20,2)](C_86_20_2_24.txt) | 24 | 24 | 22 |  |
+| [C(92,21,2)](C_92_21_2_25.txt) | 25 | 25 | 23 | Peter S |
+| [C(94,17,2)](C_94_17_2_39.txt) | 39 | 39 | 37 | Quantavane |
+| [C(95,21,2)](C_95_21_2_27.txt) | 27 | 27 | 25 |  |
+| [C(96,17,2)](C_96_17_2_40.txt) | 40 | 40 | 39 | Peter S |
+| [C(96,22,2)](C_96_22_2_25.txt) | 25 | 25 | 22 |  |
+| [C(98,21,2)](C_98_21_2_28.txt) | 28 | 28 | 27 | Quantavane |
+| [C(98,22,2)](C_98_22_2_26.txt) | 26 | 26 | 24 | Quantavane |
+| [C(99,17,2)](C_99_17_2_43.txt) | 43 | 43 | 41 |  |
+| [C(32,13,3)](C_32_13_3_28.txt) | 28 | 28 | 25 | Wynand van Staden |
+| [C(37,11,3)](C_37_11_3_68.txt) | 68 | 68 | 58 |  |
+| [C(38,16,3)](C_38_16_3_25.txt) | 25 | 25 | 22 | Wynand van Staden |
+| [C(40,11,3)](C_40_11_3_84.txt) | 84 | 83 | 73 | Wynand van Staden |
+| [C(51,14,3)](C_51_14_3_80.txt) | 80 | 80 | 73 | Wynand van Staden |
+| [C(52,15,3)](C_52_15_3_75.txt) | 75 | 73 | 63 |  |
+| [C(53,20,3)](C_53_20_3_34.txt) | 34 | 34 | 30 |  |
+| [C(56,19,3)](C_56_19_3_41.txt) | 41 | 41 | 39 | Wynand van Staden |
+| [C(60,20,3)](C_60_20_3_43.txt) | 43 | 43 | 39 |  |
+| [C(64,19,3)](C_64_19_3_69.txt) | 69 | 68 | 51 | Wynand van Staden |
+| [C(65,21,3)](C_65_21_3_47.txt) | 47 | 47 | 42 |  |
+| [C(68,18,3)](C_68_18_3_83.txt) | 83 | 83 | 76 | Wynand van Staden |
+| [C(69,22,3)](C_69_22_3_51.txt) | 51 | 51 | 44 |  |
+| [C(69,25,3)](C_69_25_3_36.txt) | 36 | 36 | 34 |  |
+| [C(72,21,3)](C_72_21_3_72.txt) | 72 | 72 | 55 |  |
+| [C(73,25,3)](C_73_25_3_39.txt) | 39 | 39 | 37 | Peter S |
+| [C(78,16,3)](C_78_16_3_178.txt) | 178 | 176 | 152 |  |
+| [C(78,19,3)](C_78_19_3_106.txt) | 106 | 106 | 91 | Wynand van Staden |
+| [C(78,23,3)](C_78_23_3_69.txt) | 69 | 68 | 51 |  |
+| [C(81,21,3)](C_81_21_3_84.txt) | 84 | 84 | 78 |  |
+| [C(82,22,3)](C_82_22_3_82.txt) | 82 | 80 | 71 | Sarg |
+| [C(83,22,3)](C_83_22_3_83.txt) | 83 | 83 | 76 |  |
+| [C(84,22,3)](C_84_22_3_84.txt) | 84 | 83 | 77 |  |
+| [C(96,25,3)](C_96_25_3_85.txt) | 85 | 83 | 78 |  |
+| [C(97,25,3)](C_97_25_3_86.txt) | 86 | 83 | 79 |  |
+| [C(36,22,4)](C_36_22_4_18.txt) | 18 | 18 | 15 |  |
+
+The proven minimums come from the La Jolla Covering Repository data. The best values come from the Covering Repository, looked up by hand, and from openly published lists, among them [covering-design-records](https://github.com/WynandVStaden/covering-design-records) by Wynand van Staden. An empty last cell means we did not note who holds the value. Please open an issue if a credit is missing or wrong.
+
+## Check them yourself
+
+Only Python 3 is needed.
+
+```sh
+python check_all.py
+python verify.py 86 6 2 C_86_6_2_255.txt
+```
+
+`verify.py` collects every covered group and counts what is missing. `verify2.py` was written differently: it walks through all the groups and looks for a block that contains each one. `check_all.py` runs both on every file.
+
+## File format
+
+One block per line, points numbered from 1. The file name gives v, k, t and the number of blocks.
+
+## How they were found
+
+By an AI-assisted computer search in December 2026. The search software is not public. Every design here can be checked without it, using the two checkers.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
