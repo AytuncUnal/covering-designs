@@ -1,6 +1,6 @@
-# Covering designs: four new upper bounds
+# Covering designs: six new upper bounds
 
-57 covering designs, each in its own text file, with two independent checkers. Four of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25 and 26 December 2026.
+59 covering designs, each in its own text file, with two independent checkers. Six of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25 and 26 December 2026.
 
 A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
 
@@ -8,12 +8,14 @@ A covering design C(v,k,t) is a set of blocks of k points, chosen from v points,
 
 | Design | Previous best on the live table | New bound | Proven minimum | Zenodo DOI |
 |---|---|---|---|---|
-| [C(41,6,2)](C_41_6_2_58.txt) | 59, Anastasios Tampakis, 2008 | **58** | 56 | [10.5281/zenodo.25629999](https://doi.org/10.5281/zenodo.25629999) |
-| [C(48,8,2)](C_48_8_2_45.txt) | 46, Franco Atzeni, 2025 | **45** | 44 | [10.5281/zenodo.25632780](https://doi.org/10.5281/zenodo.25632780) |
-| [C(51,6,2)](C_51_6_2_88.txt) | 90, A. West, 2021 | **88** | 85 | [10.5281/zenodo.25643480](https://doi.org/10.5281/zenodo.25643480) |
-| [C(86,6,2)](C_86_6_2_255.txt) | 256, Evandro De Simone and Franco Atzeni, 2026 | **255** | 244 | [10.5281/zenodo.25634595](https://doi.org/10.5281/zenodo.25634595) |
+| [C(41,6,2)](C_41_6_2_58.txt) | 59, Anastasios Tampakis, 2008 | **58** | 56 | [10.5281/zenodo.25629998](https://doi.org/10.5281/zenodo.25629998) |
+| [C(48,8,2)](C_48_8_2_45.txt) | 46, Franco Atzeni, 2025 | **45** | 44 | [10.5281/zenodo.25632779](https://doi.org/10.5281/zenodo.25632779) |
+| [C(51,6,2)](C_51_6_2_88.txt) | 90, A. West, 2021 | **88** | 85 | [10.5281/zenodo.25643479](https://doi.org/10.5281/zenodo.25643479) |
+| [C(71,8,2)](C_71_8_2_95.txt) | 96, Michael Dambmann, 2008 | **95** | 90 | [10.5281/zenodo.25645210](https://doi.org/10.5281/zenodo.25645210) |
+| [C(80,7,2)](C_80_7_2_160.txt) | 161, A. West, 2021 | **160** | 160 | [10.5281/zenodo.25645182](https://doi.org/10.5281/zenodo.25645182) |
+| [C(86,6,2)](C_86_6_2_255.txt) | 256, Evandro De Simone and Franco Atzeni, 2026 | **255** | 244 | [10.5281/zenodo.25634594](https://doi.org/10.5281/zenodo.25634594) |
 
-So 56 ≤ C(41,6,2) ≤ 58, 44 ≤ C(48,8,2) ≤ 45, 85 ≤ C(51,6,2) ≤ 88 and 244 ≤ C(86,6,2) ≤ 255. These are improved upper bounds, not proofs that the new values are the smallest possible. The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25 and 26 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
+C(80,7,2) = 160 reaches the proven minimum, so no design with fewer blocks exists: every point needs at least 14 blocks to meet the other 79 points, and 80 × 14 / 7 = 160. For the others, 56 ≤ C(41,6,2) ≤ 58, 44 ≤ C(48,8,2) ≤ 45, 85 ≤ C(51,6,2) ≤ 88, 90 ≤ C(71,8,2) ≤ 95 and 244 ≤ C(86,6,2) ≤ 255. Those five are improved upper bounds, not proofs that the new values are the smallest possible. The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25 and 26 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
 
 ## Known values
 
@@ -86,7 +88,7 @@ python check_all.py
 python verify.py 86 6 2 C_86_6_2_255.txt
 ```
 
-`verify.py` collects every covered group and counts what is missing. `verify2.py` was written differently: it walks through all the groups and looks for a block that contains each one. `check_all.py` runs both on every file.
+`verify.py` collects every covered group and counts what is missing. `verify2.py` was written differently: it walks through all the groups and looks for a block that contains each one. `check_all.py` runs both on every file. `sha256sum -c SHA256SUMS.txt` tests that no file was changed.
 
 ## File format
 
@@ -96,6 +98,10 @@ One block per line, points numbered from 1. The file name gives v, k, t and the 
 
 By an AI-assisted computer search in December 2026. The search software is not public. Every design here can be checked without it, using the two checkers.
 
+## How to cite
+
+Use the DOI of the design you need, from the first table. To cite the whole collection, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
+
 ## Licence
 
-MIT, see [LICENSE](LICENSE).
+Free for noncommercial use, with credit. The design and the texts are under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). The Python checkers are under the [PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0). For commercial use, please [open an issue](https://github.com/AytuncUnal/covering-designs/issues) first. Copies released before this version came with the MIT licence, which still applies to those copies.

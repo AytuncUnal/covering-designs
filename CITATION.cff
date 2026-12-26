@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use these designs, please cite them as below."
+type: dataset
+title: "Covering designs: six new upper bounds"
+abstract: "59 covering designs with two independent checkers. Six of them use fewer blocks than the best values listed on the live Covering Repository on 25 and 26 December 2026."
+authors:
+  - family-names: "Ünal"
+    given-names: "Aytunç"
+url: "https://github.com/AytuncUnal/covering-designs"
+repository-code: "https://github.com/AytuncUnal/covering-designs"
+license: CC-BY-NC-4.0
+date-released: "2026-12-26"
+keywords:
+  - "covering design"
+  - "combinatorics"
+references:
+  - type: dataset
+    title: "A covering design with 58 blocks: C(41,6,2) ≤ 58"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25629998"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+  - type: dataset
+    title: "A covering design with 45 blocks: C(48,8,2) ≤ 45"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25632779"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+  - type: dataset
+    title: "A covering design with 88 blocks: C(51,6,2) ≤ 88"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25643479"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+  - type: dataset
+    title: "A covering design with 95 blocks: C(71,8,2) ≤ 95"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25645210"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+  - type: dataset
+    title: "An optimal covering design with 160 blocks: C(80,7,2) = 160"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25645182"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+  - type: dataset
+    title: "A covering design with 255 blocks: C(86,6,2) ≤ 255"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25634594"
+    year: 2026
+    publisher:
+      name: "Zenodo"

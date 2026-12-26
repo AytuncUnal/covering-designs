@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Aytunç Ünal. Licence: PolyForm Noncommercial 1.0.0, https://polyformproject.org/licenses/noncommercial/1.0.0
 # verify: independent check of a covering design. Usage: verify.py v k t file
 # Checks: every block has k different numbers in 1..v, no block twice, and every t-subset of 1..v lies inside some block.
 import sys,re,itertools,math

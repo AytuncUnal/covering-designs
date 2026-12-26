@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Aytunç Ünal. Licence: PolyForm Noncommercial 1.0.0, https://polyformproject.org/licenses/noncommercial/1.0.0
 # check_all: runs both checkers on every design file in this folder. Usage: python check_all.py
 import glob, os, re, subprocess, sys
 here = os.path.dirname(os.path.abspath(__file__)); good = bad = 0

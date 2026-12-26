@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Aytunç Ünal. Licence: PolyForm Noncommercial 1.0.0, https://polyformproject.org/licenses/noncommercial/1.0.0
 # verify2: second, differently written check of a covering design (bit masks; walks every t-subset and looks for a block that holds it).
 # Usage: verify2.py v k t file
 import sys,itertools
