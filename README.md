@@ -1,6 +1,6 @@
-# Covering designs: three new upper bounds
+# Covering designs: four new upper bounds
 
-56 covering designs, each in its own text file, with two independent checkers. Three of them use fewer blocks than the best values listed on the live Covering Repository on 25 December 2026.
+57 covering designs, each in its own text file, with two independent checkers. Four of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25 and 26 December 2026.
 
 A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
 
@@ -10,9 +10,10 @@ A covering design C(v,k,t) is a set of blocks of k points, chosen from v points,
 |---|---|---|---|---|
 | [C(41,6,2)](C_41_6_2_58.txt) | 59, Anastasios Tampakis, 2008 | **58** | 56 | [10.5281/zenodo.25629999](https://doi.org/10.5281/zenodo.25629999) |
 | [C(48,8,2)](C_48_8_2_45.txt) | 46, Franco Atzeni, 2025 | **45** | 44 | [10.5281/zenodo.25632780](https://doi.org/10.5281/zenodo.25632780) |
+| [C(51,6,2)](C_51_6_2_88.txt) | 90, A. West, 2021 | **88** | 85 | [10.5281/zenodo.25643480](https://doi.org/10.5281/zenodo.25643480) |
 | [C(86,6,2)](C_86_6_2_255.txt) | 256, Evandro De Simone and Franco Atzeni, 2026 | **255** | 244 | [10.5281/zenodo.25634595](https://doi.org/10.5281/zenodo.25634595) |
 
-So 56 ≤ C(41,6,2) ≤ 58, 44 ≤ C(48,8,2) ≤ 45 and 244 ≤ C(86,6,2) ≤ 255. These are improved upper bounds, not proofs that the new values are the smallest possible. The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
+So 56 ≤ C(41,6,2) ≤ 58, 44 ≤ C(48,8,2) ≤ 45, 85 ≤ C(51,6,2) ≤ 88 and 244 ≤ C(86,6,2) ≤ 255. These are improved upper bounds, not proofs that the new values are the smallest possible. The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25 and 26 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
 
 ## Known values
 
