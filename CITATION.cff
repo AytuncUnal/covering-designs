@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use these designs, please cite them as below."
 type: dataset
-title: "Covering designs: eighteen new upper bounds"
-abstract: "72 covering designs with two independent checkers. Eighteen of them use fewer blocks than the best values listed on the live Covering Repository on 25, 26 and 27 December 2026. One of the eighteen, C(71,8,2), has since been improved by someone else."
+title: "Covering designs: nineteen new upper bounds"
+abstract: "74 covering designs with two independent checkers. Nineteen of them use fewer blocks than the best values listed on the live Covering Repository on 25, 26 and 27 December 2026."
 authors:
   - family-names: "Ünal"
     given-names: "Aytunç"
@@ -114,7 +114,7 @@ references:
     publisher:
       name: "Zenodo"
   - type: dataset
-    title: "A covering design with 95 blocks: C(71,8,2) ≤ 95"
+    title: "A covering design with 92 blocks: C(71,8,2) ≤ 92"
     authors:
       - family-names: "Ünal"
         given-names: "Aytunç"
@@ -146,6 +146,15 @@ references:
       - family-names: "Ünal"
         given-names: "Aytunç"
     doi: "10.5281/zenodo.25682306"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+  - type: dataset
+    title: "A covering design with 151 blocks: C(78,7,2) ≤ 151"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25685763"
     year: 2026
     publisher:
       name: "Zenodo"

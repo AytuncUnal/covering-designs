@@ -1,6 +1,6 @@
-# Covering designs: eighteen new upper bounds
+# Covering designs: nineteen new upper bounds
 
-72 covering designs, each in its own text file, with two independent checkers. Eighteen of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the eighteen, C(71,8,2), has since been improved by someone else, and one, C(77,5,2), has since been matched.
+74 covering designs, each in its own text file, with two independent checkers. Nineteen of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the nineteen, C(77,5,2), has since been matched.
 
 A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
 
@@ -19,21 +19,22 @@ A covering design C(v,k,t) is a set of blocks of k points, chosen from v points,
 | [C(61,10,2)](C_61_10_2_48.txt) | 49, Flavio Perona, 2011 | **48** | 45 | [10.5281/zenodo.25676076](https://doi.org/10.5281/zenodo.25676076) |
 | [C(62,10,2)](C_62_10_2_49.txt) | 50, kinski and Genivaldo Pereira, 2008 | **49** | 46 | [10.5281/zenodo.25671800](https://doi.org/10.5281/zenodo.25671800) |
 | [C(64,6,2)](C_64_6_2_140.txt) | 142, Michael Dambmann, 2008 | **140** | 139 | [10.5281/zenodo.25684203](https://doi.org/10.5281/zenodo.25684203) |
-| [C(71,8,2)](C_71_8_2_95.txt) | 96, Michael Dambmann, 2008 | **95** (now 93, see below) | 90 | [10.5281/zenodo.25645210](https://doi.org/10.5281/zenodo.25645210) |
+| [C(71,8,2)](C_71_8_2_92.txt) | 96, Michael Dambmann, 2008 | **92** | 90 | [10.5281/zenodo.25645210](https://doi.org/10.5281/zenodo.25645210) |
 | [C(74,10,2)](C_74_10_2_67.txt) | 68, derived from a C(37,5,2) design, 2009 | **67** | 67 | [10.5281/zenodo.25684205](https://doi.org/10.5281/zenodo.25684205) |
 | [C(77,5,2)](C_77_5_2_293.txt) | 296, Alessandro Jurcovich, 2020 | **293** | 293 | [10.5281/zenodo.25679163](https://doi.org/10.5281/zenodo.25679163) |
 | [C(77,7,2)](C_77_7_2_147.txt) | 148, Michael Dambmann, 2008 | **147** | 143 | [10.5281/zenodo.25682306](https://doi.org/10.5281/zenodo.25682306) |
+| [C(78,7,2)](C_78_7_2_151.txt) | 153, Michael Dambmann, 2008 | **151** | 145 | [10.5281/zenodo.25685763](https://doi.org/10.5281/zenodo.25685763) |
 | [C(79,7,2)](C_79_7_2_156.txt) | 158, Michael Dambmann, 2008 | **156** | 147 | [10.5281/zenodo.25682308](https://doi.org/10.5281/zenodo.25682308) |
 | [C(80,7,2)](C_80_7_2_160.txt) | 161, A. West, 2021 | **160** | 160 | [10.5281/zenodo.25645182](https://doi.org/10.5281/zenodo.25645182) |
 | [C(86,6,2)](C_86_6_2_255.txt) | 256, Evandro De Simone and Franco Atzeni, 2026 | **255** | 244 | [10.5281/zenodo.25634594](https://doi.org/10.5281/zenodo.25634594) |
 
-C(80,7,2) = 160, C(77,5,2) = 293 and C(74,10,2) = 67 reach the proven minimum, so no designs with fewer blocks exist. For the 160, every point needs at least 14 blocks to meet the other 79 points, and 80 × 14 / 7 = 160. For the 293, every point needs at least 19 blocks to meet the other 76 points, and 77 × 19 / 5 = 292.6, so at least 293. For the 67, every point needs at least 9 blocks to meet the other 73 points, and 74 × 9 / 10 = 66.6, so at least 67. Fourteen more are improved upper bounds, not proofs that the new values are the smallest possible: 56 ≤ C(41,6,2) ≤ 57, 45 ≤ C(43,7,2) ≤ 47, 44 ≤ C(48,8,2) ≤ 45, 118 ≤ C(49,5,2) ≤ 119, 44 ≤ C(49,8,2) ≤ 48, 85 ≤ C(51,6,2) ≤ 88, 70 ≤ C(54,7,2) ≤ 72, 47 ≤ C(57,9,2) ≤ 50, 45 ≤ C(61,10,2) ≤ 48, 46 ≤ C(62,10,2) ≤ 49, 139 ≤ C(64,6,2) ≤ 140, 143 ≤ C(77,7,2) ≤ 147, 147 ≤ C(79,7,2) ≤ 156 and 244 ≤ C(86,6,2) ≤ 255. For C(49,8,2), a recent [preprint](https://doi.org/10.5281/zenodo.25632656) reports a proof that at least 45 blocks are needed.
+C(80,7,2) = 160, C(77,5,2) = 293 and C(74,10,2) = 67 reach the proven minimum, so no designs with fewer blocks exist. For the 160, every point needs at least 14 blocks to meet the other 79 points, and 80 × 14 / 7 = 160. For the 293, every point needs at least 19 blocks to meet the other 76 points, and 77 × 19 / 5 = 292.6, so at least 293. For the 67, every point needs at least 9 blocks to meet the other 73 points, and 74 × 9 / 10 = 66.6, so at least 67. Sixteen more are improved upper bounds, not proofs that the new values are the smallest possible: 56 ≤ C(41,6,2) ≤ 57, 45 ≤ C(43,7,2) ≤ 47, 44 ≤ C(48,8,2) ≤ 45, 118 ≤ C(49,5,2) ≤ 119, 44 ≤ C(49,8,2) ≤ 48, 85 ≤ C(51,6,2) ≤ 88, 70 ≤ C(54,7,2) ≤ 72, 47 ≤ C(57,9,2) ≤ 50, 45 ≤ C(61,10,2) ≤ 48, 46 ≤ C(62,10,2) ≤ 49, 139 ≤ C(64,6,2) ≤ 140, 90 ≤ C(71,8,2) ≤ 92, 143 ≤ C(77,7,2) ≤ 147, 145 ≤ C(78,7,2) ≤ 151, 147 ≤ C(79,7,2) ≤ 156 and 244 ≤ C(86,6,2) ≤ 255. For C(49,8,2), a recent [preprint](https://doi.org/10.5281/zenodo.25632656) reports a proof that at least 45 blocks are needed.
 
 **C(41,6,2) was improved twice.** Our 58 was published on 25 December 2026, when the live table showed 59 (Anastasios Tampakis, 2008). On 27 December 2026 the live table showed 58, added that day, and we published 57.
 
 **C(43,7,2) was improved twice.** Our 48 was published on 26 December 2026, when the live table showed 49 (Anastasios Tampakis, 2008). On 27 December 2026 we published 47.
 
-**C(71,8,2) is no longer the best known.** Our 95 was below the 96 on the live table, but on 26 December 2026 Vadym Korol published a design with [93 blocks](https://doi.org/10.5281/zenodo.25654452). So 90 ≤ C(71,8,2) ≤ 93.
+**C(71,8,2) was improved twice.** Our 95 was published on 26 December 2026, when the live table showed 96 (Michael Dambmann, 2008). The same day Vadym Korol published a design with [93 blocks](https://doi.org/10.5281/zenodo.25654452). On 27 December 2026 we published 92.
 
 **C(77,5,2) = 293 is on the live table now.** We published it on 27 December 2026 at 07:34 UTC, when the live table showed 296. Looked up again later that day, the table showed 293, added by Yori Z. Both reach the proven minimum.
 
@@ -41,9 +42,11 @@ The previous values were looked up by hand on the [Covering Repository](https://
 
 ## Known values
 
-**None of these improves on the best known value.** 44 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
+**None of these improves on the best known value.** 45 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
 
 C(36,5,2) = 65 is a proven minimum, because every point needs at least 9 blocks to meet the other 35 points, and 36 × 9 / 5 = 64.8. It is not a new record: Yori Z. entered 65 on the Covering Repository on 27 December 2026, before we published ours. Our design has its own Zenodo copy: [10.5281/zenodo.25683822](https://doi.org/10.5281/zenodo.25683822).
+
+C(78,6,2) = 208 is a proven minimum too, because every point needs at least 16 blocks to meet the other 77 points, and 78 × 16 / 6 = 208. It is not a new record either: a design with 208 blocks was entered on the Covering Repository on 27 December 2026 and was there when we looked it up. Our design has its own Zenodo copy: [10.5281/zenodo.25685761](https://doi.org/10.5281/zenodo.25685761).
 
 | Design | Blocks here | Best known to us | Proven minimum | Best value credited to |
 |---|---|---|---|---|
@@ -64,6 +67,7 @@ C(36,5,2) = 65 is a proven minimum, because every point needs at least 9 blocks 
 | [C(76,14,2)](C_76_14_2_38.txt) | 38 | 38 | 36 |  |
 | [C(77,12,2)](C_77_12_2_52.txt) | 52 | 52 | 49 | Sarg |
 | [C(77,13,2)](C_77_13_2_43.txt) | 43 | 43 | 42 |  |
+| [C(78,6,2)](C_78_6_2_208.txt) | 208 | 208 | 208 |  |
 | [C(82,18,2)](C_82_18_2_27.txt) | 27 | 27 | 26 | Quantavane |
 | [C(82,19,2)](C_82_19_2_24.txt) | 24 | 24 | 22 |  |
 | [C(86,20,2)](C_86_20_2_24.txt) | 24 | 24 | 22 |  |
@@ -125,7 +129,7 @@ By an AI-assisted computer search in December 2026. The search software is not p
 
 ## How to cite
 
-Use the DOI of the design you need, from the first table or, for C(36,5,2), from the section "Known values". To cite the whole collection, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
+Use the DOI of the design you need, from the first table or, for C(36,5,2) and C(78,6,2), from the section "Known values". To cite the whole collection, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
 
 ## Licence
 
