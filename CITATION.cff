@@ -42,7 +42,7 @@ references:
     publisher:
       name: "Zenodo"
   - type: dataset
-    title: "A covering design with 120 blocks: C(49,5,2) ≤ 120"
+    title: "A covering design with 119 blocks: C(49,5,2) ≤ 119"
     authors:
       - family-names: "Ünal"
         given-names: "Aytunç"
