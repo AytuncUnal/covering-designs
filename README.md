@@ -1,6 +1,6 @@
-# Covering designs: eight new upper bounds
+# Covering designs: ten new upper bounds
 
-61 covering designs, each in its own text file, with two independent checkers. Eight of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25 and 26 December 2026. One of the eight, C(71,8,2), has since been improved by someone else.
+63 covering designs, each in its own text file, with two independent checkers. Ten of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the ten, C(71,8,2), has since been improved by someone else.
 
 A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
 
@@ -11,21 +11,23 @@ A covering design C(v,k,t) is a set of blocks of k points, chosen from v points,
 | [C(41,6,2)](C_41_6_2_58.txt) | 59, Anastasios Tampakis, 2008 | **58** | 56 | [10.5281/zenodo.25629998](https://doi.org/10.5281/zenodo.25629998) |
 | [C(43,7,2)](C_43_7_2_48.txt) | 49, Anastasios Tampakis, 2008 | **48** | 45 | [10.5281/zenodo.25663029](https://doi.org/10.5281/zenodo.25663029) |
 | [C(48,8,2)](C_48_8_2_45.txt) | 46, Franco Atzeni, 2025 | **45** | 44 | [10.5281/zenodo.25632779](https://doi.org/10.5281/zenodo.25632779) |
+| [C(49,5,2)](C_49_5_2_120.txt) | 122, Anastasios Tampakis, 2020 | **120** | 118 | [10.5281/zenodo.25671795](https://doi.org/10.5281/zenodo.25671795) |
 | [C(51,6,2)](C_51_6_2_88.txt) | 90, A. West, 2021 | **88** | 85 | [10.5281/zenodo.25643479](https://doi.org/10.5281/zenodo.25643479) |
 | [C(54,7,2)](C_54_7_2_72.txt) | 73, Jan de Heer and Steve Muir, 2009 | **72** | 70 | [10.5281/zenodo.25663324](https://doi.org/10.5281/zenodo.25663324) |
+| [C(62,10,2)](C_62_10_2_49.txt) | 50, kinski and Genivaldo Pereira, 2008 | **49** | 46 | [10.5281/zenodo.25671800](https://doi.org/10.5281/zenodo.25671800) |
 | [C(71,8,2)](C_71_8_2_95.txt) | 96, Michael Dambmann, 2008 | **95** (now 93, see below) | 90 | [10.5281/zenodo.25645210](https://doi.org/10.5281/zenodo.25645210) |
 | [C(80,7,2)](C_80_7_2_160.txt) | 161, A. West, 2021 | **160** | 160 | [10.5281/zenodo.25645182](https://doi.org/10.5281/zenodo.25645182) |
 | [C(86,6,2)](C_86_6_2_255.txt) | 256, Evandro De Simone and Franco Atzeni, 2026 | **255** | 244 | [10.5281/zenodo.25634594](https://doi.org/10.5281/zenodo.25634594) |
 
-C(80,7,2) = 160 reaches the proven minimum, so no design with fewer blocks exists: every point needs at least 14 blocks to meet the other 79 points, and 80 × 14 / 7 = 160. Six more are improved upper bounds, not proofs that the new values are the smallest possible: 56 ≤ C(41,6,2) ≤ 58, 45 ≤ C(43,7,2) ≤ 48, 44 ≤ C(48,8,2) ≤ 45, 85 ≤ C(51,6,2) ≤ 88, 70 ≤ C(54,7,2) ≤ 72 and 244 ≤ C(86,6,2) ≤ 255.
+C(80,7,2) = 160 reaches the proven minimum, so no design with fewer blocks exists: every point needs at least 14 blocks to meet the other 79 points, and 80 × 14 / 7 = 160. Eight more are improved upper bounds, not proofs that the new values are the smallest possible: 56 ≤ C(41,6,2) ≤ 58, 45 ≤ C(43,7,2) ≤ 48, 44 ≤ C(48,8,2) ≤ 45, 118 ≤ C(49,5,2) ≤ 120, 85 ≤ C(51,6,2) ≤ 88, 70 ≤ C(54,7,2) ≤ 72, 46 ≤ C(62,10,2) ≤ 49 and 244 ≤ C(86,6,2) ≤ 255.
 
 **C(71,8,2) is no longer the best known.** Our 95 was below the 96 on the live table, but on 26 December 2026 Vadym Korol published a design with [93 blocks](https://doi.org/10.5281/zenodo.25654452). So 90 ≤ C(71,8,2) ≤ 93.
 
-The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25 and 26 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
+The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25, 26 and 27 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
 
 ## Known values
 
-**None of these improves on the best known value.** 43 of them have the same number of blocks as the best value known to us on 26 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
+**None of these improves on the best known value.** 43 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
 
 | Design | Blocks here | Best known to us | Proven minimum | Best value credited to |
 |---|---|---|---|---|
