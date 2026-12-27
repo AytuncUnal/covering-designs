@@ -1,6 +1,6 @@
-# Covering designs: eleven new upper bounds
+# Covering designs: twelve new upper bounds
 
-64 covering designs, each in its own text file, with two independent checkers. Eleven of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the eleven, C(71,8,2), has since been improved by someone else.
+65 covering designs, each in its own text file, with two independent checkers. Twelve of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the twelve, C(71,8,2), has since been improved by someone else.
 
 A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
 
@@ -17,10 +17,11 @@ A covering design C(v,k,t) is a set of blocks of k points, chosen from v points,
 | [C(61,10,2)](C_61_10_2_48.txt) | 49, Flavio Perona, 2011 | **48** | 45 | [10.5281/zenodo.25676076](https://doi.org/10.5281/zenodo.25676076) |
 | [C(62,10,2)](C_62_10_2_49.txt) | 50, kinski and Genivaldo Pereira, 2008 | **49** | 46 | [10.5281/zenodo.25671800](https://doi.org/10.5281/zenodo.25671800) |
 | [C(71,8,2)](C_71_8_2_95.txt) | 96, Michael Dambmann, 2008 | **95** (now 93, see below) | 90 | [10.5281/zenodo.25645210](https://doi.org/10.5281/zenodo.25645210) |
+| [C(77,5,2)](C_77_5_2_293.txt) | 296, Alessandro Jurcovich, 2020 | **293** | 293 | [10.5281/zenodo.25679163](https://doi.org/10.5281/zenodo.25679163) |
 | [C(80,7,2)](C_80_7_2_160.txt) | 161, A. West, 2021 | **160** | 160 | [10.5281/zenodo.25645182](https://doi.org/10.5281/zenodo.25645182) |
 | [C(86,6,2)](C_86_6_2_255.txt) | 256, Evandro De Simone and Franco Atzeni, 2026 | **255** | 244 | [10.5281/zenodo.25634594](https://doi.org/10.5281/zenodo.25634594) |
 
-C(80,7,2) = 160 reaches the proven minimum, so no design with fewer blocks exists: every point needs at least 14 blocks to meet the other 79 points, and 80 × 14 / 7 = 160. Nine more are improved upper bounds, not proofs that the new values are the smallest possible: 56 ≤ C(41,6,2) ≤ 58, 45 ≤ C(43,7,2) ≤ 48, 44 ≤ C(48,8,2) ≤ 45, 118 ≤ C(49,5,2) ≤ 119, 85 ≤ C(51,6,2) ≤ 88, 70 ≤ C(54,7,2) ≤ 72, 45 ≤ C(61,10,2) ≤ 48, 46 ≤ C(62,10,2) ≤ 49 and 244 ≤ C(86,6,2) ≤ 255.
+C(80,7,2) = 160 and C(77,5,2) = 293 reach the proven minimum, so no designs with fewer blocks exist. For the 160, every point needs at least 14 blocks to meet the other 79 points, and 80 × 14 / 7 = 160. For the 293, every point needs at least 19 blocks to meet the other 76 points, and 77 × 19 / 5 = 292.6, so at least 293. Nine more are improved upper bounds, not proofs that the new values are the smallest possible: 56 ≤ C(41,6,2) ≤ 58, 45 ≤ C(43,7,2) ≤ 48, 44 ≤ C(48,8,2) ≤ 45, 118 ≤ C(49,5,2) ≤ 119, 85 ≤ C(51,6,2) ≤ 88, 70 ≤ C(54,7,2) ≤ 72, 45 ≤ C(61,10,2) ≤ 48, 46 ≤ C(62,10,2) ≤ 49 and 244 ≤ C(86,6,2) ≤ 255.
 
 **C(71,8,2) is no longer the best known.** Our 95 was below the 96 on the live table, but on 26 December 2026 Vadym Korol published a design with [93 blocks](https://doi.org/10.5281/zenodo.25654452). So 90 ≤ C(71,8,2) ≤ 93.
 
