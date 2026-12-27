@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these designs, please cite them as below."
 type: dataset
 title: "Covering designs: sixteen new upper bounds"
-abstract: "69 covering designs with two independent checkers. Sixteen of them use fewer blocks than the best values listed on the live Covering Repository on 25, 26 and 27 December 2026. One of the sixteen, C(71,8,2), has since been improved by someone else."
+abstract: "70 covering designs with two independent checkers. Sixteen of them use fewer blocks than the best values listed on the live Covering Repository on 25, 26 and 27 December 2026. One of the sixteen, C(71,8,2), has since been improved by someone else."
 authors:
   - family-names: "Ünal"
     given-names: "Aytunç"

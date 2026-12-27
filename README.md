@@ -1,6 +1,6 @@
 # Covering designs: sixteen new upper bounds
 
-69 covering designs, each in its own text file, with two independent checkers. Sixteen of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the sixteen, C(71,8,2), has since been improved by someone else.
+70 covering designs, each in its own text file, with two independent checkers. Sixteen of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the sixteen, C(71,8,2), has since been improved by someone else, and one, C(77,5,2), has since been matched.
 
 A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
 
@@ -31,14 +31,19 @@ C(80,7,2) = 160 and C(77,5,2) = 293 reach the proven minimum, so no designs with
 
 **C(71,8,2) is no longer the best known.** Our 95 was below the 96 on the live table, but on 26 December 2026 Vadym Korol published a design with [93 blocks](https://doi.org/10.5281/zenodo.25654452). So 90 ≤ C(71,8,2) ≤ 93.
 
+**C(77,5,2) = 293 is on the live table now.** We published it on 27 December 2026 at 07:34 UTC, when the live table showed 296. Looked up again later that day, the table showed 293, added by Yori Z. Both reach the proven minimum.
+
 The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25, 26 and 27 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
 
 ## Known values
 
-**None of these improves on the best known value.** 43 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
+**None of these improves on the best known value.** 44 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
+
+C(36,5,2) = 65 is a proven minimum, because every point needs at least 9 blocks to meet the other 35 points, and 36 × 9 / 5 = 64.8. It is not a new record: Yori Z. entered 65 on the Covering Repository on 27 December 2026, before we published ours. Our design has its own Zenodo copy: [10.5281/zenodo.25683822](https://doi.org/10.5281/zenodo.25683822).
 
 | Design | Blocks here | Best known to us | Proven minimum | Best value credited to |
 |---|---|---|---|---|
+| [C(36,5,2)](C_36_5_2_65.txt) | 65 | 65 | 65 | Yori Z. |
 | [C(41,7,2)](C_41_7_2_42.txt) | 42 | 42 | 41 | Adam Faust |
 | [C(41,9,2)](C_41_9_2_27.txt) | 27 | 27 | 26 | Quantavane |
 | [C(53,10,2)](C_53_10_2_36.txt) | 36 | 36 | 35 | Sarg |
@@ -116,7 +121,7 @@ By an AI-assisted computer search in December 2026. The search software is not p
 
 ## How to cite
 
-Use the DOI of the design you need, from the first table. To cite the whole collection, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
+Use the DOI of the design you need, from the first table or, for C(36,5,2), from the section "Known values". To cite the whole collection, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
 
 ## Licence
 
