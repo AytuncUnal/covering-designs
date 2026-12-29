@@ -1,0 +1,16 @@
+Copyright (c) 2026 Aytunç Ünal
+
+Two licences apply, depending on the file.
+
+1. Everything except the Python files (the covering designs C_*.txt, the README and the other texts):
+   Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).
+   Full text: LICENSE-DATA.txt, also at https://creativecommons.org/licenses/by-nc/4.0/
+
+2. The Python files (*.py):
+   PolyForm Noncommercial License 1.0.0.
+   Full text: LICENSE-CODE.md, also at https://polyformproject.org/licenses/noncommercial/1.0.0
+   Required Notice: Copyright (c) 2026 Aytunç Ünal (https://github.com/AytuncUnal)
+
+The two licence texts belong to their own publishers.
+
+For commercial use, please ask the author first: open an issue at https://github.com/AytuncUnal/covering-designs/issues
