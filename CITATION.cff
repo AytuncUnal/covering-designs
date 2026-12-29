@@ -213,11 +213,11 @@ references:
     publisher:
       name: "Zenodo"
   - type: dataset
-    title: "151 covering designs with t = 2 to 5, not claimed as records"
+    title: "156 covering designs with t = 2 to 5, not claimed as records"
     authors:
       - family-names: "Ünal"
         given-names: "Aytunç"
-    doi: "10.5281/zenodo.25759301"
+    doi: "10.5281/zenodo.25759299"
     year: 2026
     publisher:
       name: "Zenodo"
