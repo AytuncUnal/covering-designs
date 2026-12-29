@@ -1,16 +1,18 @@
-# 151 covering designs with t = 2 to 5, not claimed as records
+# 156 covering designs with t = 2 to 5, not claimed as records
 
-151 covering designs, each in its own text file, with two independent checkers. They were found in December 2026 and published on 29 December 2026. **None of them is claimed as a record.**
+156 covering designs, each in its own text file, with two independent checkers. They were found in December 2026 and published on 29 December 2026. **None of them is claimed as a record.**
 
-A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible. Here 15 designs have t = 2, 68 have t = 3, 53 have t = 4 and 15 have t = 5.
+A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible. Here 15 designs have t = 2, 71 have t = 3, 54 have t = 4 and 16 have t = 5.
 
-Permanent copy on Zenodo, for citing: [10.5281/zenodo.25759301](https://doi.org/10.5281/zenodo.25759301)
+Permanent copy on Zenodo, for citing: [10.5281/zenodo.25759299](https://doi.org/10.5281/zenodo.25759299)
+
+Version 1.1, 29 December 2026: five designs added, and C(49,20,4) and C(83,18,3) replaced by designs with fewer blocks (91 and 147). Version 1.0 of the same day had 151 designs.
 
 | Group | Designs |
 |---|---|
-| Fewer blocks than any value we could read, not checked on the live table | 121 |
-| Same number of blocks as the best known value | 20 |
-| More blocks than the best known value | 10 |
+| Fewer blocks than any value we could read, not checked on the live table | 123 |
+| Same number of blocks as the best known value | 22 |
+| More blocks than the best known value | 11 |
 
 ## Fewer blocks than any value we could read
 
@@ -50,6 +52,7 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(77,22,3)](C_77_22_3_74.txt) | 74 | 75 | 60 |
 | [C(78,17,3)](C_78_17_3_147.txt) | 147 | 155 | 134 |
 | [C(78,21,3)](C_78_21_3_81.txt) | 81 | 83 | 71 |
+| [C(79,16,3)](C_79_16_3_181.txt) | 181 | 182 | 158 |
 | [C(79,17,3)](C_79_17_3_148.txt) | 148 | 157 | 140 |
 | [C(79,18,3)](C_79_18_3_138.txt) | 138 | 140 | 119 |
 | [C(79,21,3)](C_79_21_3_81.txt) | 81 | 83 | 76 |
@@ -93,7 +96,7 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(47,18,4)](C_47_18_4_106.txt) | 106 | 108 | 87 |
 | [C(47,19,4)](C_47_19_4_95.txt) | 95 | 98 | 65 |
 | [C(49,19,4)](C_49_19_4_105.txt) | 105 | 106 | 78 |
-| [C(49,20,4)](C_49_20_4_92.txt) | 92 | 94 | 64 |
+| [C(49,20,4)](C_49_20_4_91.txt) | 91 | 94 | 64 |
 | [C(52,21,4)](C_52_21_4_97.txt) | 97 | 99 | 65 |
 | [C(53,21,4)](C_53_21_4_100.txt) | 100 | 104 | 74 |
 | [C(55,22,4)](C_55_22_4_97.txt) | 97 | 98 | 73 |
@@ -141,6 +144,7 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(44,24,5)](C_44_24_5_58.txt) | 58 | 60 | 43 |
 | [C(45,24,5)](C_45_24_5_60.txt) | 60 | 61 | 51 |
 | [C(45,25,5)](C_45_25_5_56.txt) | 56 | 57 | 40 |
+| [C(46,19,5)](C_46_19_5_280.txt) | 280 | 297 | 177 |
 
 ## Same number of blocks as the best known value
 
@@ -165,7 +169,9 @@ These improve nothing. They are separate examples that anyone can check and reus
 | [C(55,12,3)](C_55_12_3_157.txt) | 157 | 157 | 138 |
 | [C(63,17,3)](C_63_17_3_80.txt) | 80 | 80 | 75 |
 | [C(74,20,3)](C_74_20_3_79.txt) | 79 | 79 | 71 |
+| [C(83,18,3)](C_83_18_3_147.txt) | 147 | 147 | 134 |
 | [C(29,11,4)](C_29_11_4_102.txt) | 102 | 102 | 90 |
+| [C(36,14,4)](C_36_14_4_103.txt) | 103 | 103 | 85 |
 | [C(57,22,4)](C_57_22_4_102.txt) | 102 | 102 | 78 |
 | [C(58,22,4)](C_58_22_4_102.txt) | 102 | 102 | 80 |
 
@@ -180,7 +186,8 @@ Better designs than these are known. They are included so that the collection is
 | [C(60,16,3)](C_60_16_3_81.txt) | 81 | 80 | 75 |
 | [C(71,16,3)](C_71_16_3_141.txt) | 141 | 137 | 120 |
 | [C(76,20,3)](C_76_20_3_82.txt) | 82 | 81 | 76 |
-| [C(83,18,3)](C_83_18_3_149.txt) | 149 | 147 | 134 |
+| [C(77,21,3)](C_77_21_3_79.txt) | 79 | 78 | 70 |
+| [C(78,22,3)](C_78_22_3_76.txt) | 76 | 75 | 61 |
 | [C(62,16,4)](C_62_16_4_488.txt) | 488 | 483 | 349 |
 | [C(41,16,5)](C_41_16_5_363.txt) | 363 | 345 | 234 |
 | [C(42,16,5)](C_42_16_5_389.txt) | 389 | 378 | 273 |

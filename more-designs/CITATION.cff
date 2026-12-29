@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use these designs, please cite them as below."
 type: dataset
-title: "151 covering designs with t = 2 to 5, not claimed as records"
-abstract: "151 covering designs, with two independent checkers. None is claimed as a record: 121 have fewer blocks than any value we could read but were not checked on the live Covering Repository, 20 equal the best known value and 10 have more blocks."
+title: "156 covering designs with t = 2 to 5, not claimed as records"
+abstract: "156 covering designs, with two independent checkers. None is claimed as a record: 123 have fewer blocks than any value we could read but were not checked on the live Covering Repository, 22 equal the best known value and 11 have more blocks."
 authors:
   - family-names: "Ünal"
     given-names: "Aytunç"
-doi: "10.5281/zenodo.25759301"
+doi: "10.5281/zenodo.25759299"
 url: "https://github.com/AytuncUnal/covering-designs"
 repository-code: "https://github.com/AytuncUnal/covering-designs"
 license: CC-BY-NC-4.0
