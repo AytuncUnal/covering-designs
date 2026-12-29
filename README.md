@@ -43,6 +43,12 @@ C(80,7,2) = 160, C(77,5,2) = 293 and C(74,10,2) = 67 reach the proven minimum, s
 
 The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25, 26 and 27 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
 
+## More designs, not claimed as records
+
+The folder [more-designs](more-designs) holds 151 further designs with t = 2 to 5, published on 29 December 2026. **None of them is claimed as a record.** 121 have fewer blocks than any value we could read, but they were not checked against the live table. 20 have the same number of blocks as the best known value, and 10 have more. Its README lists them all. Two of them, C(72,21,3) with 70 blocks and C(83,22,3) with 82, have fewer blocks than our own designs of these sizes in the table below.
+
+Permanent copy on Zenodo, for citing: [10.5281/zenodo.25759301](https://doi.org/10.5281/zenodo.25759301)
+
 ## Known values
 
 **None of these improves on the best known value.** 45 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.

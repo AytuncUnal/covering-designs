@@ -9,7 +9,7 @@ authors:
 url: "https://github.com/AytuncUnal/covering-designs"
 repository-code: "https://github.com/AytuncUnal/covering-designs"
 license: CC-BY-NC-4.0
-date-released: "2026-12-27"
+date-released: "2026-12-29"
 keywords:
   - "covering design"
   - "combinatorics"
@@ -209,6 +209,15 @@ references:
       - family-names: "Ünal"
         given-names: "Aytunç"
     doi: "10.5281/zenodo.25634594"
+    year: 2026
+    publisher:
+      name: "Zenodo"
+  - type: dataset
+    title: "151 covering designs with t = 2 to 5, not claimed as records"
+    authors:
+      - family-names: "Ünal"
+        given-names: "Aytunç"
+    doi: "10.5281/zenodo.25759301"
     year: 2026
     publisher:
       name: "Zenodo"
