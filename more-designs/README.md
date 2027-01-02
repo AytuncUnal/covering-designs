@@ -1,10 +1,12 @@
-# 174 covering designs with t = 2 to 5, not claimed as records
+# 190 covering designs with t = 2 to 5, not claimed as records
 
-174 covering designs, each in its own text file, with two independent checkers. They were found in December 2026. The first version was published on 29 December 2026, this one on 31 December 2026. **None of them is claimed as a record.**
+190 covering designs, each in its own text file, with two independent checkers. They were found in December 2026 and on 1 January 2027. The first version was published on 29 December 2026, this one on 2 January 2027. **None of them is claimed as a record.**
 
-A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible. Here 16 designs have t = 2, 79 have t = 3, 59 have t = 4 and 20 have t = 5.
+A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible. Here 16 designs have t = 2, 86 have t = 3, 65 have t = 4 and 23 have t = 5.
 
 Permanent copy on Zenodo, for citing: [10.5281/zenodo.25759299](https://doi.org/10.5281/zenodo.25759299)
+
+Version 1.3, 2 January 2027: 16 designs added, and 8 replaced by designs with fewer blocks: C(73,21,3) (72), C(81,23,3) (74), C(85,23,3) (79), C(86,23,3) (81), C(63,22,4) (125), C(67,25,4) (110), C(70,23,4) (177), C(43,21,5) (100).
 
 Version 1.2, 31 December 2026: 18 designs added, and 7 replaced by designs with fewer blocks: C(65,19,3) (70), C(85,24,3) (75), C(88,17,3) (224), C(49,19,4) (104), C(66,24,4) (114), C(67,25,4) (111), C(46,19,5) (279).
 
@@ -12,13 +14,13 @@ Version 1.1, 29 December 2026: five designs added, and C(49,20,4) and C(83,18,3)
 
 | Group | Designs |
 |---|---|
-| Fewer blocks than any value we could read, not checked on the live table | 141 |
+| Fewer blocks than any value we could read, not checked on the live table | 157 |
 | Same number of blocks as the best known value | 22 |
 | More blocks than the best known value | 11 |
 
 ## Fewer blocks than any value we could read
 
-**These have not been checked against the live [Covering Repository](https://coveringrepository.com), so any of them may already be known there, or already be beaten.** The newest full copy of its table that we could compare with is from 24 October 2026. We also compared with the La Jolla Covering Repository data of March 2026 and with openly published lists on Zenodo and GitHub, read again on 31 December 2026. Not every source could be opened. The results have not been peer reviewed.
+**These have not been checked against the live [Covering Repository](https://coveringrepository.com), so any of them may already be known there, or already be beaten.** The newest full copy of its table that we could compare with is from 24 October 2026. We also compared with the La Jolla Covering Repository data of March 2026 and with openly published lists on Zenodo and GitHub, read again on 2 January 2027. Not every source could be opened. The results have not been peer reviewed.
 
 If you know an earlier design with as few blocks, please [open an issue](https://github.com/AytuncUnal/covering-designs/issues) and it will be corrected here.
 
@@ -26,6 +28,7 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 |---|---|---|---|
 | [C(90,21,2)](C_90_21_2_24.txt) | 24 | 25 | 22 |
 | [C(42,12,3)](C_42_12_3_73.txt) | 73 | 76 | 63 |
+| [C(44,11,3)](C_44_11_3_109.txt) | 109 | 110 | 96 |
 | [C(52,14,3)](C_52_14_3_81.txt) | 81 | 82 | 75 |
 | [C(53,12,3)](C_53_12_3_145.txt) | 145 | 147 | 129 |
 | [C(53,15,3)](C_53_15_3_75.txt) | 75 | 76 | 64 |
@@ -37,6 +40,7 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(59,12,3)](C_59_12_3_195.txt) | 195 | 196 | 168 |
 | [C(59,13,3)](C_59_13_3_156.txt) | 156 | 157 | 132 |
 | [C(59,16,3)](C_59_16_3_79.txt) | 79 | 80 | 74 |
+| [C(60,13,3)](C_60_13_3_160.txt) | 160 | 164 | 139 |
 | [C(60,17,3)](C_60_17_3_75.txt) | 75 | 76 | 64 |
 | [C(63,15,3)](C_63_15_3_121.txt) | 121 | 123 | 101 |
 | [C(65,14,3)](C_65_14_3_164.txt) | 164 | 166 | 140 |
@@ -49,10 +53,11 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(70,19,3)](C_70_19_3_79.txt) | 79 | 80 | 70 |
 | [C(70,20,3)](C_70_20_3_73.txt) | 73 | 75 | 60 |
 | [C(71,15,3)](C_71_15_3_167.txt) | 167 | 168 | 142 |
+| [C(71,17,3)](C_71_17_3_116.txt) | 116 | 117 | 97 |
 | [C(71,20,3)](C_71_20_3_75.txt) | 75 | 76 | 64 |
 | [C(72,21,3)](C_72_21_3_70.txt) | 70 | 71 | 55 |
 | [C(73,20,3)](C_73_20_3_78.txt) | 78 | 79 | 70 |
-| [C(73,21,3)](C_73_21_3_73.txt) | 73 | 74 | 56 |
+| [C(73,21,3)](C_73_21_3_72.txt) | 72 | 74 | 56 |
 | [C(74,21,3)](C_74_21_3_75.txt) | 75 | 76 | 60 |
 | [C(75,21,3)](C_75_21_3_76.txt) | 76 | 77 | 65 |
 | [C(76,19,3)](C_76_19_3_97.txt) | 97 | 99 | 84 |
@@ -65,13 +70,15 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(79,18,3)](C_79_18_3_138.txt) | 138 | 140 | 119 |
 | [C(79,21,3)](C_79_21_3_81.txt) | 81 | 83 | 76 |
 | [C(79,22,3)](C_79_22_3_77.txt) | 77 | 78 | 65 |
+| [C(79,23,3)](C_79_23_3_71.txt) | 71 | 72 | 55 |
 | [C(80,16,3)](C_80_16_3_186.txt) | 186 | 187 | 165 |
+| [C(80,17,3)](C_80_17_3_156.txt) | 156 | 160 | 142 |
 | [C(80,18,3)](C_80_18_3_140.txt) | 140 | 143 | 120 |
 | [C(80,21,3)](C_80_21_3_82.txt) | 82 | 83 | 77 |
 | [C(80,22,3)](C_80_22_3_78.txt) | 78 | 79 | 70 |
 | [C(80,23,3)](C_80_23_3_73.txt) | 73 | 75 | 56 |
 | [C(81,18,3)](C_81_18_3_141.txt) | 141 | 144 | 126 |
-| [C(81,23,3)](C_81_23_3_75.txt) | 75 | 76 | 60 |
+| [C(81,23,3)](C_81_23_3_74.txt) | 74 | 76 | 60 |
 | [C(82,23,3)](C_82_23_3_75.txt) | 75 | 77 | 61 |
 | [C(82,24,3)](C_82_24_3_69.txt) | 69 | 71 | 52 |
 | [C(83,22,3)](C_83_22_3_82.txt) | 82 | 83 | 76 |
@@ -79,26 +86,29 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(84,18,3)](C_84_18_3_153.txt) | 153 | 157 | 140 |
 | [C(84,23,3)](C_84_23_3_79.txt) | 79 | 80 | 70 |
 | [C(85,18,3)](C_85_18_3_159.txt) | 159 | 162 | 142 |
-| [C(85,23,3)](C_85_23_3_80.txt) | 80 | 82 | 71 |
+| [C(85,23,3)](C_85_23_3_79.txt) | 79 | 82 | 71 |
 | [C(85,24,3)](C_85_24_3_75.txt) | 75 | 77 | 61 |
 | [C(86,18,3)](C_86_18_3_160.txt) | 160 | 163 | 144 |
 | [C(86,19,3)](C_86_19_3_145.txt) | 145 | 147 | 127 |
-| [C(86,23,3)](C_86_23_3_82.txt) | 82 | 83 | 72 |
+| [C(86,23,3)](C_86_23_3_81.txt) | 81 | 83 | 72 |
 | [C(87,19,3)](C_87_19_3_147.txt) | 147 | 148 | 129 |
 | [C(87,23,3)](C_87_23_3_82.txt) | 82 | 84 | 77 |
 | [C(88,17,3)](C_88_17_3_224.txt) | 224 | 227 | 187 |
+| [C(88,20,3)](C_88_20_3_138.txt) | 138 | 139 | 115 |
 | [C(89,18,3)](C_89_18_3_183.txt) | 183 | 184 | 159 |
 | [C(94,20,3)](C_94_20_3_151.txt) | 151 | 152 | 141 |
 | [C(95,19,3)](C_95_19_3_187.txt) | 187 | 189 | 160 |
 | [C(97,21,3)](C_97_21_3_150.txt) | 150 | 152 | 130 |
 | [C(98,21,3)](C_98_21_3_151.txt) | 151 | 153 | 140 |
 | [C(99,20,3)](C_99_20_3_165.txt) | 165 | 166 | 154 |
+| [C(99,21,3)](C_99_21_3_152.txt) | 152 | 153 | 142 |
 | [C(99,22,3)](C_99_22_3_144.txt) | 144 | 145 | 122 |
 | [C(28,10,4)](C_28_10_4_144.txt) | 144 | 147 | 110 |
 | [C(28,11,4)](C_28_11_4_99.txt) | 99 | 102 | 84 |
 | [C(29,10,4)](C_29_10_4_184.txt) | 184 | 185 | 145 |
 | [C(30,12,4)](C_30_12_4_93.txt) | 93 | 94 | 73 |
 | [C(31,10,4)](C_31_10_4_250.txt) | 250 | 251 | 186 |
+| [C(40,15,4)](C_40_15_4_112.txt) | 112 | 113 | 91 |
 | [C(42,16,4)](C_42_16_4_106.txt) | 106 | 108 | 87 |
 | [C(42,17,4)](C_42_17_4_93.txt) | 93 | 94 | 72 |
 | [C(43,16,4)](C_43_16_4_110.txt) | 110 | 111 | 95 |
@@ -109,13 +119,16 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(46,18,4)](C_46_18_4_101.txt) | 101 | 103 | 77 |
 | [C(47,18,4)](C_47_18_4_106.txt) | 106 | 108 | 87 |
 | [C(47,19,4)](C_47_19_4_95.txt) | 95 | 98 | 65 |
+| [C(48,21,4)](C_48_21_4_66.txt) | 66 | 69 | 51 |
 | [C(49,19,4)](C_49_19_4_104.txt) | 104 | 106 | 78 |
 | [C(49,20,4)](C_49_20_4_91.txt) | 91 | 94 | 64 |
+| [C(51,20,4)](C_51_20_4_102.txt) | 102 | 105 | 74 |
 | [C(52,20,4)](C_52_20_4_105.txt) | 105 | 106 | 78 |
 | [C(52,21,4)](C_52_21_4_97.txt) | 97 | 99 | 65 |
 | [C(53,21,4)](C_53_21_4_100.txt) | 100 | 104 | 74 |
 | [C(55,22,4)](C_55_22_4_97.txt) | 97 | 98 | 73 |
 | [C(56,22,4)](C_56_22_4_99.txt) | 99 | 102 | 74 |
+| [C(56,23,4)](C_56_23_4_91.txt) | 91 | 93 | 61 |
 | [C(57,23,4)](C_57_23_4_95.txt) | 95 | 98 | 65 |
 | [C(58,23,4)](C_58_23_4_98.txt) | 98 | 102 | 74 |
 | [C(59,22,4)](C_59_22_4_111.txt) | 111 | 114 | 92 |
@@ -127,7 +140,7 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(62,22,4)](C_62_22_4_120.txt) | 120 | 126 | 105 |
 | [C(62,23,4)](C_62_23_4_112.txt) | 112 | 115 | 92 |
 | [C(62,24,4)](C_62_24_4_103.txt) | 103 | 108 | 78 |
-| [C(63,22,4)](C_63_22_4_126.txt) | 126 | 130 | 112 |
+| [C(63,22,4)](C_63_22_4_125.txt) | 125 | 130 | 112 |
 | [C(63,23,4)](C_63_23_4_113.txt) | 113 | 116 | 94 |
 | [C(63,24,4)](C_63_24_4_107.txt) | 107 | 111 | 79 |
 | [C(63,25,4)](C_63_25_4_98.txt) | 98 | 103 | 66 |
@@ -142,23 +155,28 @@ If you know an earlier design with as few blocks, please [open an issue](https:/
 | [C(66,23,4)](C_66_23_4_127.txt) | 127 | 138 | 112 |
 | [C(66,24,4)](C_66_24_4_114.txt) | 114 | 116 | 94 |
 | [C(66,25,4)](C_66_25_4_109.txt) | 109 | 112 | 80 |
-| [C(67,25,4)](C_67_25_4_111.txt) | 111 | 114 | 89 |
+| [C(67,24,4)](C_67_24_4_117.txt) | 117 | 118 | 101 |
+| [C(67,25,4)](C_67_25_4_110.txt) | 110 | 114 | 89 |
 | [C(68,25,4)](C_68_25_4_113.txt) | 113 | 115 | 93 |
-| [C(70,23,4)](C_70_23_4_178.txt) | 178 | 189 | 134 |
+| [C(69,25,4)](C_69_25_4_114.txt) | 114 | 116 | 94 |
+| [C(70,23,4)](C_70_23_4_177.txt) | 177 | 189 | 134 |
 | [C(70,25,4)](C_70_25_4_117.txt) | 117 | 118 | 101 |
 | [C(71,25,4)](C_71_25_4_120.txt) | 120 | 126 | 108 |
 | [C(72,24,4)](C_72_24_4_151.txt) | 151 | 153 | 126 |
+| [C(29,17,5)](C_29_17_5_47.txt) | 47 | 48 | 35 |
 | [C(30,15,5)](C_30_15_5_93.txt) | 93 | 94 | 68 |
 | [C(31,18,5)](C_31_18_5_51.txt) | 51 | 52 | 37 |
 | [C(33,18,5)](C_33_18_5_58.txt) | 58 | 59 | 50 |
+| [C(33,20,5)](C_33_20_5_42.txt) | 42 | 43 | 27 |
 | [C(34,21,5)](C_34_21_5_39.txt) | 39 | 40 | 25 |
+| [C(37,18,5)](C_37_18_5_104.txt) | 104 | 105 | 74 |
 | [C(37,20,5)](C_37_20_5_60.txt) | 60 | 61 | 50 |
 | [C(38,21,5)](C_38_21_5_58.txt) | 58 | 59 | 42 |
 | [C(41,17,5)](C_41_17_5_270.txt) | 270 | 290 | 177 |
 | [C(41,22,5)](C_41_22_5_60.txt) | 60 | 61 | 51 |
 | [C(42,23,5)](C_42_23_5_58.txt) | 58 | 59 | 42 |
 | [C(42,24,5)](C_42_24_5_53.txt) | 53 | 54 | 37 |
-| [C(43,21,5)](C_43_21_5_103.txt) | 103 | 106 | 70 |
+| [C(43,21,5)](C_43_21_5_100.txt) | 100 | 106 | 70 |
 | [C(43,22,5)](C_43_22_5_72.txt) | 72 | 73 | 59 |
 | [C(43,23,5)](C_43_23_5_60.txt) | 60 | 61 | 51 |
 | [C(44,24,5)](C_44_24_5_58.txt) | 58 | 60 | 43 |
@@ -236,7 +254,7 @@ python verify.py 28 10 4 C_28_10_4_144.txt
 
 ## How they were found
 
-By an AI-assisted computer search in December 2026. The search software is not public. Every design here can be checked without it.
+By an AI-assisted computer search in December 2026 and January 2027. The search software is not public. Every design here can be checked without it.
 
 These designs are also in the collection [covering-designs](https://github.com/AytuncUnal/covering-designs) on GitHub, next to twenty-two designs that did improve on the live table.
 
