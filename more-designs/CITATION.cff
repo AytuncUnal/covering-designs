@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use these designs, please cite them as below."
 type: dataset
-title: "190 covering designs with t = 2 to 5, not claimed as records"
-abstract: "190 covering designs, with two independent checkers. None is claimed as a record: 157 have fewer blocks than any value we could read but were not checked on the live Covering Repository, 22 equal the best known value and 11 have more blocks."
+title: "190 covering designs with t = 2 to 5, 48 of them new upper bounds"
+abstract: "190 covering designs, with two independent checkers. 48 use fewer blocks than the best values listed on the live Covering Repository on 2 January 2027, 89 equal the best known value and 53 have more blocks."
 authors:
   - family-names: "Ünal"
     given-names: "Aytunç"
