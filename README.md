@@ -45,7 +45,7 @@ The previous values were looked up by hand on the [Covering Repository](https://
 
 ## More designs, not claimed as records
 
-The folder [more-designs](more-designs) holds 174 further designs with t = 2 to 5, published on 29 and 31 December 2026. **None of them is claimed as a record.** 141 have fewer blocks than any value we could read, but they were not checked against the live table. 22 have the same number of blocks as the best known value, and 11 have more. Its README lists them all. Two of them, C(72,21,3) with 70 blocks and C(83,22,3) with 82, have fewer blocks than our own designs of these sizes in the table below.
+The folder [more-designs](more-designs) holds 190 further designs with t = 2 to 5, published between 29 December 2026 and 2 January 2027. **None of them is claimed as a record.** 157 have fewer blocks than any value we could read, but they were not checked against the live table. 22 have the same number of blocks as the best known value, and 11 have more. Its README lists them all. Two of them, C(72,21,3) with 70 blocks and C(83,22,3) with 82, have fewer blocks than our own designs of these sizes in the table below.
 
 Permanent copy on Zenodo, for citing: [10.5281/zenodo.25759299](https://doi.org/10.5281/zenodo.25759299)
 
