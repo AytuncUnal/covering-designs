@@ -1,10 +1,10 @@
-# Covering designs: twenty-two new upper bounds
+# Covering designs: seventy new upper bounds
 
-77 covering designs, each in its own text file, with two independent checkers. Twenty-two of them use fewer blocks than the best values listed on the live Covering Repository, looked up on 25, 26 and 27 December 2026. One of the twenty-two, C(77,5,2), has since been matched.
+Seventy covering designs that use fewer blocks than the best values listed on the live Covering Repository when we looked them up: 22 with t = 2 (25 to 27 December 2026) and 48 with t = 3, 4 and 5 (2 January 2027). One of them, C(77,5,2), has since been matched. Every design is in its own text file, and two independent checkers are included. The collection also holds 197 designs that improve nothing and are shared as examples.
 
 A covering design C(v,k,t) is a set of blocks of k points, chosen from v points, such that every group of t points lies inside at least one block. The aim is to use as few blocks as possible.
 
-## New upper bounds
+## New upper bounds with t = 2
 
 | Design | Previous best on the live table | New bound | Proven minimum | Zenodo DOI |
 |---|---|---|---|---|
@@ -41,17 +41,74 @@ C(80,7,2) = 160, C(77,5,2) = 293 and C(74,10,2) = 67 reach the proven minimum, s
 
 **C(77,5,2) = 293 is on the live table now.** We published it on 27 December 2026 at 07:34 UTC, when the live table showed 296. Looked up again later that day, the table showed 293, added by Yori Z. Both reach the proven minimum.
 
-The previous values were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25, 26 and 27 December 2026. We found no earlier designs of these sizes in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
+The previous values of the t = 2 designs were looked up by hand on the [Covering Repository](https://coveringrepository.com) on 25, 26 and 27 December 2026. For all seventy, we found no earlier designs with as few blocks in the open archives and lists we could read, but we may have missed one. The results have not been peer reviewed. C(41,6,2) also has [its own repository](https://github.com/AytuncUnal/covering-design-41-6-2).
 
-## More designs, not claimed as records
+## New upper bounds with t = 3, 4 and 5
 
-The folder [more-designs](more-designs) holds 190 further designs with t = 2 to 5, published between 29 December 2026 and 2 January 2027. **None of them is claimed as a record.** 157 have fewer blocks than any value we could read, but they were not checked against the live table. 22 have the same number of blocks as the best known value, and 11 have more. Its README lists them all. Two of them, C(72,21,3) with 70 blocks and C(83,22,3) with 82, have fewer blocks than our own designs of these sizes in the table below.
+These 48 designs are in the folder [more-designs](more-designs): 26 with t = 3, 14 with t = 4 and 8 with t = 5. The values in the second column were looked up by hand on the live Covering Repository on 2 January 2027. None of the 48 reaches the lower bound, so fewer blocks may still be possible.
 
-Permanent copy on Zenodo, for citing: [10.5281/zenodo.25759299](https://doi.org/10.5281/zenodo.25759299)
+| Design | Live table, 2 January 2027 | New bound | Lower bound |
+|---|---|---|---|
+| [C(44,11,3)](more-designs/C_44_11_3_109.txt) | 110 | **109** | 96 |
+| [C(53,12,3)](more-designs/C_53_12_3_145.txt) | 147 | **145** | 129 |
+| [C(58,16,3)](more-designs/C_58_16_3_77.txt) | 78 | **77** | 69 |
+| [C(59,12,3)](more-designs/C_59_12_3_195.txt) | 196 | **195** | 168 |
+| [C(65,19,3)](more-designs/C_65_19_3_70.txt) | 71 | **70** | 55 |
+| [C(66,19,3)](more-designs/C_66_19_3_72.txt) | 73 | **72** | 60 |
+| [C(68,22,3)](more-designs/C_68_22_3_49.txt) | 50 | **49** | 44 |
+| [C(69,20,3)](more-designs/C_69_20_3_71.txt) | 72 | **71** | 56 |
+| [C(70,20,3)](more-designs/C_70_20_3_73.txt) | 74 | **73** | 60 |
+| [C(71,17,3)](more-designs/C_71_17_3_116.txt) | 117 | **116** | 97 |
+| [C(72,21,3)](more-designs/C_72_21_3_70.txt) | 72 (*) | **70** | 55 |
+| [C(73,21,3)](more-designs/C_73_21_3_72.txt) | 73 | **72** | 56 |
+| [C(79,18,3)](more-designs/C_79_18_3_138.txt) | 140 | **138** | 119 |
+| [C(79,23,3)](more-designs/C_79_23_3_71.txt) | 72 | **71** | 55 |
+| [C(80,18,3)](more-designs/C_80_18_3_140.txt) | 143 | **140** | 120 |
+| [C(81,18,3)](more-designs/C_81_18_3_141.txt) | 144 | **141** | 126 |
+| [C(82,23,3)](more-designs/C_82_23_3_75.txt) | 76 | **75** | 61 |
+| [C(82,24,3)](more-designs/C_82_24_3_69.txt) | 71 | **69** | 52 |
+| [C(83,24,3)](more-designs/C_83_24_3_71.txt) | 72 | **71** | 56 |
+| [C(84,18,3)](more-designs/C_84_18_3_153.txt) | 154 | **153** | 140 |
+| [C(86,18,3)](more-designs/C_86_18_3_160.txt) | 161 | **160** | 144 |
+| [C(88,17,3)](more-designs/C_88_17_3_224.txt) | 225 | **224** | 187 |
+| [C(88,20,3)](more-designs/C_88_20_3_138.txt) | 139 | **138** | 115 |
+| [C(89,18,3)](more-designs/C_89_18_3_183.txt) | 184 | **183** | 159 |
+| [C(95,19,3)](more-designs/C_95_19_3_187.txt) | 189 | **187** | 160 |
+| [C(99,22,3)](more-designs/C_99_22_3_144.txt) | 145 | **144** | 122 |
+| [C(30,12,4)](more-designs/C_30_12_4_93.txt) | 94 | **93** | 73 |
+| [C(42,16,4)](more-designs/C_42_16_4_106.txt) | 108 | **106** | 87 |
+| [C(42,17,4)](more-designs/C_42_17_4_93.txt) | 95 (*) | **93** | 72 |
+| [C(43,16,4)](more-designs/C_43_16_4_110.txt) | 111 | **110** | 95 |
+| [C(43,17,4)](more-designs/C_43_17_4_95.txt) | 99 | **95** | 74 |
+| [C(44,17,4)](more-designs/C_44_17_4_101.txt) | 104 | **101** | 86 |
+| [C(45,17,4)](more-designs/C_45_17_4_109.txt) | 110 | **109** | 88 |
+| [C(46,18,4)](more-designs/C_46_18_4_101.txt) | 102 | **101** | 77 |
+| [C(59,23,4)](more-designs/C_59_23_4_100.txt) | 101 | **100** | 75 |
+| [C(61,21,4)](more-designs/C_61_21_4_137.txt) | 138 | **137** | 114 |
+| [C(62,22,4)](more-designs/C_62_22_4_120.txt) | 121 | **120** | 105 |
+| [C(62,24,4)](more-designs/C_62_24_4_103.txt) | 104 | **103** | 78 |
+| [C(64,25,4)](more-designs/C_64_25_4_101.txt) | 102 | **101** | 75 |
+| [C(65,22,4)](more-designs/C_65_22_4_143.txt) | 149 (*) | **143** | 122 |
+| [C(29,17,5)](more-designs/C_29_17_5_47.txt) | 48 | **47** | 35 |
+| [C(30,15,5)](more-designs/C_30_15_5_93.txt) | 94 | **93** | 68 |
+| [C(33,20,5)](more-designs/C_33_20_5_42.txt) | 43 | **42** | 27 |
+| [C(34,21,5)](more-designs/C_34_21_5_39.txt) | 40 | **39** | 25 |
+| [C(37,18,5)](more-designs/C_37_18_5_104.txt) | 105 | **104** | 74 |
+| [C(43,21,5)](more-designs/C_43_21_5_100.txt) | 101 | **100** | 70 |
+| [C(45,25,5)](more-designs/C_45_25_5_56.txt) | 57 | **56** | 40 |
+| [C(46,19,5)](more-designs/C_46_19_5_279.txt) | 286 | **279** | 177 |
+
+(*) Lower values than on the live table were published elsewhere: 71 for C(72,21,3) by Chulmin Pyo ([Zenodo](https://doi.org/10.5281/zenodo.25705289)), and 94 for C(42,17,4) and 145 for C(65,22,4) by Ali Serda Çarlı ([Zenodo](https://doi.org/10.5281/zenodo.25749427)). The new bounds are below these too.
+
+Permanent copy of all 48 on Zenodo, for citing: [10.5281/zenodo.25759299](https://doi.org/10.5281/zenodo.25759299)
+
+## More designs
+
+The folder [more-designs](more-designs) holds 190 designs with t = 2 to 5, first published between 29 December 2026 and 2 January 2027. 48 of them are the new upper bounds in the table above. **The other 142 improve nothing:** 89 have the same number of blocks as the best known value, and 53 have more. The README of the folder lists them all. Two of its designs, C(72,21,3) with 70 blocks and C(83,22,3) with 82, have fewer blocks than our own designs of these sizes in the table below.
 
 ## Known values
 
-**None of these improves on the best known value.** 45 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
+**None of the designs in this section improves on the best known value.** 45 of them have the same number of blocks as the best value known to us on 27 December 2026. The other 10 need one to three blocks more. They are shared as separate examples that anyone can check and reuse.
 
 C(36,5,2) = 65 is a proven minimum, because every point needs at least 9 blocks to meet the other 35 points, and 36 × 9 / 5 = 64.8. It is not a new record: Yori Z. entered 65 on the Covering Repository on 27 December 2026, before we published ours. Our design has its own Zenodo copy: [10.5281/zenodo.25683822](https://doi.org/10.5281/zenodo.25683822).
 
@@ -134,11 +191,11 @@ One block per line, points numbered from 1. The file name gives v, k, t and the 
 
 ## How they were found
 
-By an AI-assisted computer search in December 2026. The search software is not public. Every design here can be checked without it, using the two checkers.
+By an AI-assisted computer search in December 2026 and January 2027. The search software is not public. Every design here can be checked without it, using the two checkers.
 
 ## How to cite
 
-Use the DOI of the design you need, from the first table or, for C(36,5,2) and C(78,6,2), from the section "Known values". To cite the whole collection, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
+Use the DOI of the design you need: from the first table for t = 2, from the text below the second table for t = 3, 4 and 5, and from the section "Known values" for C(36,5,2) and C(78,6,2). To cite the whole collection, use [CITATION.cff](CITATION.cff) or the "Cite this repository" button on GitHub.
 
 ## Licence
 

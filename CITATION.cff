@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use these designs, please cite them as below."
 type: dataset
-title: "Covering designs: twenty-two new upper bounds"
-abstract: "77 covering designs with two independent checkers. Twenty-two of them use fewer blocks than the best values listed on the live Covering Repository on 25, 26 and 27 December 2026."
+title: "Covering designs: seventy new upper bounds"
+abstract: "267 covering designs with two independent checkers. Seventy of them use fewer blocks than the best values listed on the live Covering Repository when they were looked up, between 25 December 2026 and 2 January 2027."
 authors:
   - family-names: "Ünal"
     given-names: "Aytunç"
@@ -213,7 +213,7 @@ references:
     publisher:
       name: "Zenodo"
   - type: dataset
-    title: "190 covering designs with t = 2 to 5, not claimed as records"
+    title: "190 covering designs with t = 2 to 5, 48 of them new upper bounds"
     authors:
       - family-names: "Ünal"
         given-names: "Aytunç"
